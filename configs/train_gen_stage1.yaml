@@ -1,0 +1,51 @@
+# Configuration for stage 1 music generation training
+model:
+  vocab_size: 500
+  d_model: 512
+  n_heads: 8
+  n_layers: 8
+  d_ff: 2048
+  max_seq_len: 1024
+  dropout: 0.1
+  control_dim: 50  # Control token dimension
+
+training:
+  batch_size: 8
+  learning_rate: 1e-4
+  num_epochs: 10
+  warmup_steps: 1000
+  weight_decay: 0.01
+  gradient_accumulation_steps: 4
+  fp16: true
+  gradient_checkpointing: true
+  max_grad_norm: 1.0
+
+data:
+  dataset_path: "data/lakh_midi"
+  train_split: 0.9
+  val_split: 0.1
+  cache_dir: "cache/gen_stage1"
+  max_sequence_length: 1024
+  control_weight: 0.1  # Weight for control adherence loss
+
+optimizer:
+  type: "AdamW"
+  betas: [0.9, 0.95]
+  eps: 1e-8
+
+scheduler:
+  type: "cosine"
+  warmup_ratio: 0.1
+
+logging:
+  log_interval: 100
+  eval_interval: 500
+  save_interval: 1000
+  output_dir: "outputs/gen_stage1"
+  wandb_project: "lyric2music-gen-stage1"
+
+early_stopping:
+  patience: 3
+  min_delta: 0.001
+  monitor: "val_loss"
+

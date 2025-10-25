@@ -1,0 +1,47 @@
+# Configuration for training BERT emotion detection on lyrics
+model:
+  name: "distilbert-base-uncased"
+  num_labels: 2  # Valence and Arousal
+  dropout: 0.1
+  hidden_size: 768
+
+training:
+  batch_size: 16
+  learning_rate: 2e-5
+  num_epochs: 5
+  warmup_steps: 100
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  gradient_accumulation_steps: 1
+  fp16: true
+  gradient_checkpointing: true
+
+data:
+  max_length: 512
+  train_split: 0.8
+  val_split: 0.1
+  test_split: 0.1
+  dataset_path: "data/moody_lyrics"
+  cache_dir: "cache/bert_va"
+
+optimizer:
+  type: "AdamW"
+  betas: [0.9, 0.999]
+  eps: 1e-8
+
+scheduler:
+  type: "cosine"
+  warmup_ratio: 0.1
+
+logging:
+  log_interval: 100
+  eval_interval: 500
+  save_interval: 1000
+  output_dir: "outputs/bert_va"
+  wandb_project: "lyric2music-bert-va"
+
+early_stopping:
+  patience: 3
+  min_delta: 0.001
+  monitor: "val_loss"
+

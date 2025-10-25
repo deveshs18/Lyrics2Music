@@ -1,0 +1,148 @@
+# Large datasets - DO NOT COMMIT
+EMOPIA_1.0/
+Lakh MIDI/
+MoodyLyrics/
+outputs/
+cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+ENV/
+env/
+venv/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+runs/logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Model checkpoints (too large for git)
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+
+# Audio files (generated outputs)
+*.wav
+*.mp3
+*.flac
+*.aiff
+
+# MIDI files (keep only demo examples)
+*.mid
+*.midi
+!demo_output/*.mid
+
+# Data files (keep processed, exclude raw)
+*.csv
+*.xlsx
+*.xls
+!data/*.json
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+lyrics_input.txt
+demo_output/results.json

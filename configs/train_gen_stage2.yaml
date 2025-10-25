@@ -1,0 +1,52 @@
+# Configuration for stage 2 music generation training (refinement)
+model:
+  vocab_size: 500
+  d_model: 512
+  n_heads: 8
+  n_layers: 10  # Increased layers for stage 2
+  d_ff: 2048
+  max_seq_len: 1024
+  dropout: 0.1
+  control_dim: 50
+
+training:
+  batch_size: 4  # Smaller batch size for larger model
+  learning_rate: 5e-5  # Lower learning rate for refinement
+  num_epochs: 5
+  warmup_steps: 500
+  weight_decay: 0.01
+  gradient_accumulation_steps: 8
+  fp16: true
+  gradient_checkpointing: true
+  max_grad_norm: 1.0
+
+data:
+  dataset_path: "data/lakh_midi"
+  train_split: 0.9
+  val_split: 0.1
+  cache_dir: "cache/gen_stage2"
+  max_sequence_length: 1024
+  control_weight: 0.2  # Higher control weight for refinement
+  pretrained_path: "outputs/gen_stage1/best_model.pt"
+
+optimizer:
+  type: "AdamW"
+  betas: [0.9, 0.95]
+  eps: 1e-8
+
+scheduler:
+  type: "cosine"
+  warmup_ratio: 0.05
+
+logging:
+  log_interval: 50
+  eval_interval: 250
+  save_interval: 500
+  output_dir: "outputs/gen_stage2"
+  wandb_project: "lyric2music-gen-stage2"
+
+early_stopping:
+  patience: 2
+  min_delta: 0.001
+  monitor: "val_loss"
+

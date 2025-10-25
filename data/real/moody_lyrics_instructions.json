@@ -1,0 +1,9 @@
+{
+  "instructions": [
+    "1. Download MoodyLyrics from: https://github.com/midas-research/moodylyrics",
+    "2. Extract the CSV file",
+    "3. Convert to our format:",
+    "   - text: lyrics",
+    "   - va: [valence, arousal] (normalized to -1 to 1)"
+  ]
+}

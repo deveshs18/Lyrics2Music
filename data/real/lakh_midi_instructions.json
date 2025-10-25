@@ -1,0 +1,9 @@
+{
+  "instructions": [
+    "1. Download Lakh MIDI from: https://colinraffel.com/projects/lmd/",
+    "2. Extract MIDI files to data/real/lakh_midi/",
+    "3. Convert to our format:",
+    "   - Process MIDI files to REMI tokens",
+    "   - Create control parameters for each song"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "instructions": [
+    "1. Download EMOPIA from: https://github.com/annahung31/EMOPIA",
+    "2. Extract MIDI files to data/real/emopia/",
+    "3. Convert to our format:",
+    "   - Process MIDI files to REMI tokens",
+    "   - Map emotion labels to VA values"
+  ]
+}

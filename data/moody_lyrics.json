@@ -1,0 +1,702 @@
+[
+  {
+    "text": "I'm confident and proud, I can do anything",
+    "va": [
+      0.8245386481478053,
+      0.5447188681669284
+    ]
+  },
+  {
+    "text": "I feel scared and anxious, what will happen next",
+    "va": [
+      -0.436069542934607,
+      0.7409334881340556
+    ]
+  },
+  {
+    "text": "I feel so happy today, dancing in the sunshine",
+    "va": [
+      0.7740457248688644,
+      0.6201463104380356
+    ]
+  },
+  {
+    "text": "The rain is falling, my heart is breaking",
+    "va": [
+      -0.6534500047170179,
+      -0.20588930223492058
+    ]
+  },
+  {
+    "text": "I feel so happy today, dancing in the sunshine",
+    "va": [
+      0.7068484684178165,
+      0.6777780650426594
+    ]
+  },
+  {
+    "text": "I'm confident and proud, I can do anything",
+    "va": [
+      0.8948958826625835,
+      0.6048474003128181
+    ]
+  },
+  {
+    "text": "I'm excited about the future, full of energy",
+    "va": [
+      0.7011632133934853,
+      0.7537101187139419
+    ]
+  },
+  {
+    "text": "I'm surprised and amazed, this is incredible",
+    "va": [
+      0.7285681335088645,
+      0.8712150710821812
+    ]
+  },
+  {
+    "text": "I'm excited about the future, full of energy",
+    "va": [
+      0.675105467013944,
+      1.0
+    ]
+  },
+  {
+    "text": "I'm angry and frustrated, nothing goes right",
+    "va": [
+      -0.5957429407432203,
+      0.647667788727957
+    ]
+  },
+  {
+    "text": "I'm surprised and amazed, this is incredible",
+    "va": [
+      0.5792857904047616,
+      0.8940735460200976
+    ]
+  },
+  {
+    "text": "I feel relaxed and content, everything is perfect",
+    "va": [
+      0.3357006827724329,
+      -0.1067799229796772
+    ]
+  },
+  {
+    "text": "The rain is falling, my heart is breaking",
+    "va": [
+      -0.7842929930483594,
+      -0.3039106024334646
+    ]
+  },
+  {
+    "text": "I feel relaxed and content, everything is perfect",
+    "va": [
+      0.7184253758078158,
+      -0.24100988567611403
+    ]
+  },
+  {
+    "text": "I'm angry and frustrated, nothing goes right",
+    "va": [
+      -0.9744904610785737,
+      0.6807427230353671
+    ]
+  },
+  {
+    "text": "The rain is falling, my heart is breaking",
+    "va": [
+      -0.715748243336863,
+      -0.22783088072999097
+    ]
+  },
+  {
+    "text": "I feel sad and lonely, missing you so much",
+    "va": [
+      -0.6083544080363646,
+      -0.48449761156943494
+    ]
+  },
+  {
+    "text": "I feel calm and peaceful, like a gentle breeze",
+    "va": [
+      0.3594320071395234,
+      -0.23652715117767864
+    ]
+  },
+  {
+    "text": "I'm excited about the future, full of energy",
+    "va": [
+      0.5426392630322225,
+      0.8061949379908125
+    ]
+  },
+  {
+    "text": "I feel relaxed and content, everything is perfect",
+    "va": [
+      0.39410670714154117,
+      -0.26728054475122376
+    ]
+  },
+  {
+    "text": "I'm surprised and amazed, this is incredible",
+    "va": [
+      0.7443247856120412,
+      0.8713105376293367
+    ]
+  },
+  {
+    "text": "I feel calm and peaceful, like a gentle breeze",
+    "va": [
+      0.3366354140851877,
+      -0.15294479972996203
+    ]
+  },
+  {
+    "text": "I feel so happy today, dancing in the sunshine",
+    "va": [
+      0.6022030799315056,
+      0.7284916752921773
+    ]
+  },
+  {
+    "text": "I feel so happy today, dancing in the sunshine",
+    "va": [
+      0.6710717082187989,
+      0.5576818899967384
+    ]
+  },
+  {
+    "text": "I feel scared and anxious, what will happen next",
+    "va": [
+      -0.5418623333593438,
+      0.5346032734844407
+    ]
+  },
+  {
+    "text": "I'm angry and frustrated, nothing goes right",
+    "va": [
+      -0.7795749071346957,
+      0.6818728925293432
+    ]
+  },
+  {
+    "text": "I feel relaxed and content, everything is perfect",
+    "va": [
+      0.5300098669567646,
+      0.017475171000022133
+    ]
+  },
+  {
+    "text": "I feel sad and lonely, missing you so much",
+    "va": [
+      -0.5488925421563183,
+      -0.39882142498155504
+    ]
+  },
+  {
+    "text": "I feel sad and lonely, missing you so much",
+    "va": [
+      -0.6207293924902451,
+      -0.26190825259973227
+    ]
+  },
+  {
+    "text": "I'm surprised and amazed, this is incredible",
+    "va": [
+      0.8929542329943355,
+      0.7955671266692728
+    ]
+  },
+  {
+    "text": "I feel scared and anxious, what will happen next",
+    "va": [
+      -0.5426470467943371,
+      0.474523277191335
+    ]
+  },
+  {
+    "text": "The rain is falling, my heart is breaking",
+    "va": [
+      -0.7319975379902878,
+      -0.3501463148919982
+    ]
+  },
+  {
+    "text": "I'm surprised and amazed, this is incredible",
+    "va": [
+      0.7990862147459477,
+      0.8563778949942745
+    ]
+  },
+  {
+    "text": "I'm excited about the future, full of energy",
+    "va": [
+      0.4265697139009966,
+      0.7555473040596332
+    ]
+  },
+  {
+    "text": "I'm surprised and amazed, this is incredible",
+    "va": [
+      0.8657737994147456,
+      1.0
+    ]
+  },
+  {
+    "text": "I feel calm and peaceful, like a gentle breeze",
+    "va": [
+      0.4710652108374245,
+      -0.16247953302628576
+    ]
+  },
+  {
+    "text": "I'm surprised and amazed, this is incredible",
+    "va": [
+      0.6472599402816503,
+      1.0
+    ]
+  },
+  {
+    "text": "I feel sad and lonely, missing you so much",
+    "va": [
+      -0.4018562664984868,
+      -0.28394015716564475
+    ]
+  },
+  {
+    "text": "I feel calm and peaceful, like a gentle breeze",
+    "va": [
+      0.5375207324166406,
+      -0.2558093181938453
+    ]
+  },
+  {
+    "text": "I'm angry and frustrated, nothing goes right",
+    "va": [
+      -0.8303003328401289,
+      0.6950437859075013
+    ]
+  },
+  {
+    "text": "I feel scared and anxious, what will happen next",
+    "va": [
+      -0.5557115987011614,
+      0.6200278766528666
+    ]
+  },
+  {
+    "text": "I feel relaxed and content, everything is perfect",
+    "va": [
+      0.5088866229464324,
+      -0.12754490399145427
+    ]
+  },
+  {
+    "text": "I feel so happy today, dancing in the sunshine",
+    "va": [
+      0.8476862581725045,
+      0.5916099630868976
+    ]
+  },
+  {
+    "text": "I'm confident and proud, I can do anything",
+    "va": [
+      0.9398714383115407,
+      0.5518321676824791
+    ]
+  },
+  {
+    "text": "I feel relaxed and content, everything is perfect",
+    "va": [
+      0.5023513192471396,
+      -0.08175375360197919
+    ]
+  },
+  {
+    "text": "I'm confident and proud, I can do anything",
+    "va": [
+      1.0,
+      0.4669754830359047
+    ]
+  },
+  {
+    "text": "I feel relaxed and content, everything is perfect",
+    "va": [
+      0.605165155361382,
+      -0.06921123883206282
+    ]
+  },
+  {
+    "text": "I'm excited about the future, full of energy",
+    "va": [
+      0.5734834297034239,
+      0.6312523623133726
+    ]
+  },
+  {
+    "text": "I'm confident and proud, I can do anything",
+    "va": [
+      1.0,
+      0.5260989766205614
+    ]
+  },
+  {
+    "text": "I feel sad and lonely, missing you so much",
+    "va": [
+      -0.6404691203252223,
+      -0.3762390702664174
+    ]
+  },
+  {
+    "text": "I'm excited about the future, full of energy",
+    "va": [
+      0.5359089203913042,
+      0.7226585601547272
+    ]
+  },
+  {
+    "text": "I'm excited about the future, full of energy",
+    "va": [
+      0.6158379177389254,
+      0.7748286865106059
+    ]
+  },
+  {
+    "text": "The rain is falling, my heart is breaking",
+    "va": [
+      -0.7876198129784561,
+      -0.38570626353334103
+    ]
+  },
+  {
+    "text": "I'm confident and proud, I can do anything",
+    "va": [
+      0.8514664508950723,
+      0.5269122359824966
+    ]
+  },
+  {
+    "text": "I feel calm and peaceful, like a gentle breeze",
+    "va": [
+      0.5651975265486177,
+      -0.3289790272414543
+    ]
+  },
+  {
+    "text": "I'm angry and frustrated, nothing goes right",
+    "va": [
+      -0.9431675488251909,
+      0.6465055003694644
+    ]
+  },
+  {
+    "text": "I'm angry and frustrated, nothing goes right",
+    "va": [
+      -0.8410725548908484,
+      0.6595971257990771
+    ]
+  },
+  {
+    "text": "I'm surprised and amazed, this is incredible",
+    "va": [
+      0.6575297492394702,
+      0.8799729285422905
+    ]
+  },
+  {
+    "text": "I feel so happy today, dancing in the sunshine",
+    "va": [
+      0.8497913443579534,
+      0.6194701351837896
+    ]
+  },
+  {
+    "text": "I feel calm and peaceful, like a gentle breeze",
+    "va": [
+      0.38284290775763513,
+      -0.3081571313207155
+    ]
+  },
+  {
+    "text": "I'm surprised and amazed, this is incredible",
+    "va": [
+      0.5650356921954395,
+      1.0
+    ]
+  },
+  {
+    "text": "I'm surprised and amazed, this is incredible",
+    "va": [
+      0.677856742163027,
+      0.7358513170725868
+    ]
+  },
+  {
+    "text": "I feel calm and peaceful, like a gentle breeze",
+    "va": [
+      0.4824692753510917,
+      -0.13999304575115923
+    ]
+  },
+  {
+    "text": "I'm surprised and amazed, this is incredible",
+    "va": [
+      0.5473649948559844,
+      0.88404712974499
+    ]
+  },
+  {
+    "text": "I'm surprised and amazed, this is incredible",
+    "va": [
+      0.7419779875024315,
+      0.8338410477664961
+    ]
+  },
+  {
+    "text": "I feel scared and anxious, what will happen next",
+    "va": [
+      -0.47827487132568564,
+      0.41697912075487475
+    ]
+  },
+  {
+    "text": "I feel calm and peaceful, like a gentle breeze",
+    "va": [
+      0.39190024846086263,
+      -0.4122636667422207
+    ]
+  },
+  {
+    "text": "I feel sad and lonely, missing you so much",
+    "va": [
+      -0.5489734908198017,
+      -0.3801908824570815
+    ]
+  },
+  {
+    "text": "I'm excited about the future, full of energy",
+    "va": [
+      0.5134084540593019,
+      0.7777618490528311
+    ]
+  },
+  {
+    "text": "I'm excited about the future, full of energy",
+    "va": [
+      0.5443305104294343,
+      0.578526661365393
+    ]
+  },
+  {
+    "text": "I feel scared and anxious, what will happen next",
+    "va": [
+      -0.53794375774184,
+      0.7313382191920826
+    ]
+  },
+  {
+    "text": "I feel relaxed and content, everything is perfect",
+    "va": [
+      0.6148391273477435,
+      -0.029301612438271687
+    ]
+  },
+  {
+    "text": "I feel calm and peaceful, like a gentle breeze",
+    "va": [
+      0.3186425475437684,
+      -0.2287814853664144
+    ]
+  },
+  {
+    "text": "The rain is falling, my heart is breaking",
+    "va": [
+      -0.6113579125994848,
+      -0.25150646424400375
+    ]
+  },
+  {
+    "text": "The rain is falling, my heart is breaking",
+    "va": [
+      -0.6733645669228068,
+      -0.33200025334379557
+    ]
+  },
+  {
+    "text": "The rain is falling, my heart is breaking",
+    "va": [
+      -0.6620230558549249,
+      -0.39179298328806805
+    ]
+  },
+  {
+    "text": "I feel sad and lonely, missing you so much",
+    "va": [
+      -0.7285886652917433,
+      -0.3125301729543374
+    ]
+  },
+  {
+    "text": "I feel calm and peaceful, like a gentle breeze",
+    "va": [
+      0.3658450251274017,
+      -0.07184037905757829
+    ]
+  },
+  {
+    "text": "The rain is falling, my heart is breaking",
+    "va": [
+      -0.6272966186772259,
+      -0.30845751138069066
+    ]
+  },
+  {
+    "text": "The rain is falling, my heart is breaking",
+    "va": [
+      -0.8243013085772269,
+      -0.2942224004345129
+    ]
+  },
+  {
+    "text": "I'm confident and proud, I can do anything",
+    "va": [
+      0.8757403501407778,
+      0.6425477819142423
+    ]
+  },
+  {
+    "text": "I'm confident and proud, I can do anything",
+    "va": [
+      1.0,
+      0.4996815085767625
+    ]
+  },
+  {
+    "text": "I'm excited about the future, full of energy",
+    "va": [
+      0.6381231883011207,
+      0.844554060351918
+    ]
+  },
+  {
+    "text": "I feel relaxed and content, everything is perfect",
+    "va": [
+      0.3443748965430008,
+      -0.038160870438210495
+    ]
+  },
+  {
+    "text": "I feel scared and anxious, what will happen next",
+    "va": [
+      -0.572165236588131,
+      0.5275296090100023
+    ]
+  },
+  {
+    "text": "I'm surprised and amazed, this is incredible",
+    "va": [
+      0.7658207942623205,
+      0.8373168061517224
+    ]
+  },
+  {
+    "text": "I'm confident and proud, I can do anything",
+    "va": [
+      1.0,
+      0.7333558990509988
+    ]
+  },
+  {
+    "text": "I'm excited about the future, full of energy",
+    "va": [
+      0.5898009635572502,
+      0.6370510732826212
+    ]
+  },
+  {
+    "text": "I feel sad and lonely, missing you so much",
+    "va": [
+      -0.6011307123436096,
+      -0.2606614776501076
+    ]
+  },
+  {
+    "text": "I'm confident and proud, I can do anything",
+    "va": [
+      0.9022541740199392,
+      0.45319394951975916
+    ]
+  },
+  {
+    "text": "I feel scared and anxious, what will happen next",
+    "va": [
+      -0.5110651866870286,
+      0.7506963368650836
+    ]
+  },
+  {
+    "text": "I feel sad and lonely, missing you so much",
+    "va": [
+      -0.7872347016110243,
+      -0.38485507036225386
+    ]
+  },
+  {
+    "text": "I'm confident and proud, I can do anything",
+    "va": [
+      0.8955585015436279,
+      0.5584485756833755
+    ]
+  },
+  {
+    "text": "I feel sad and lonely, missing you so much",
+    "va": [
+      -0.6062535445797843,
+      -0.4790079745875542
+    ]
+  },
+  {
+    "text": "I feel relaxed and content, everything is perfect",
+    "va": [
+      0.6925050491551344,
+      -0.16387343664233162
+    ]
+  },
+  {
+    "text": "I'm confident and proud, I can do anything",
+    "va": [
+      0.9357739023368438,
+      0.3503714809115387
+    ]
+  },
+  {
+    "text": "The rain is falling, my heart is breaking",
+    "va": [
+      -0.7518610372781491,
+      -0.23036413307854436
+    ]
+  },
+  {
+    "text": "I'm excited about the future, full of energy",
+    "va": [
+      0.866072748456062,
+      0.7919458500763056
+    ]
+  },
+  {
+    "text": "The rain is falling, my heart is breaking",
+    "va": [
+      -0.7148892303376454,
+      -0.2621044690220741
+    ]
+  },
+  {
+    "text": "I'm angry and frustrated, nothing goes right",
+    "va": [
+      -0.9257352912700261,
+      0.8465609004426807
+    ]
+  }
+]

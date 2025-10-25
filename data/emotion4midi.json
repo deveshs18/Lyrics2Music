@@ -1,0 +1,702 @@
+[
+  {
+    "audio_path": "data/mock/audio/relaxed_song.wav",
+    "va": [
+      0.43852392111363503,
+      -0.18833141168900452
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/somber_song.wav",
+    "va": [
+      -0.48902443758115444,
+      -0.10215852872669792
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/somber_song.wav",
+    "va": [
+      -0.4466522623353358,
+      -0.22822659284040714
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/angry_song.wav",
+    "va": [
+      -0.6956616452988229,
+      0.686080545457251
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/excited_song.wav",
+    "va": [
+      0.5335815962027961,
+      0.773311769003243
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/energetic_song.wav",
+    "va": [
+      0.7285855123223198,
+      0.9256239595114669
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.770593012830853,
+      0.5631604573016737
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/relaxed_song.wav",
+    "va": [
+      0.447546048036707,
+      -0.08807519407177125
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/excited_song.wav",
+    "va": [
+      0.7052239152625496,
+      0.8848336479989531
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/energetic_song.wav",
+    "va": [
+      0.6384297312553666,
+      0.832145154090629
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/sad_song.wav",
+    "va": [
+      -0.5124838886299129,
+      -0.19944577468625552
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.8653847740387441,
+      0.41348842365995697
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/somber_song.wav",
+    "va": [
+      -0.4677761717646977,
+      -0.20982006862935718
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/sad_song.wav",
+    "va": [
+      -0.7094984955029567,
+      -0.4803547381293206
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      1.0,
+      0.45390843064992425
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.5983382520925765,
+      0.7915502082953046
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.8591061923526492,
+      0.44732804723574354
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/sad_song.wav",
+    "va": [
+      -0.6795564898957235,
+      -0.29614084856676914
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.8445663080323456,
+      0.5742040124498689
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/excited_song.wav",
+    "va": [
+      0.6481406310997326,
+      0.8897488716140046
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.9588801635532498,
+      0.6237853863063108
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.9144288058652732,
+      0.48280013866082233
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/sad_song.wav",
+    "va": [
+      -0.6466466338716228,
+      -0.33977779817145104
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/energetic_song.wav",
+    "va": [
+      0.7200470911147993,
+      0.8970884821593054
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/angry_song.wav",
+    "va": [
+      -0.930243794663299,
+      0.6811273025446989
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/relaxed_song.wav",
+    "va": [
+      0.4212781723686167,
+      0.07536773032246527
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/relaxed_song.wav",
+    "va": [
+      0.4092574476637722,
+      -0.02260643077295274
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.8662098803773257,
+      0.5659419116880194
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.83125608795068,
+      0.43437935804034794
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/sad_song.wav",
+    "va": [
+      -0.5633580635315325,
+      -0.22096890751858092
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/sad_song.wav",
+    "va": [
+      -0.7522187120867789,
+      -0.23613385039759754
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/calm_song.wav",
+    "va": [
+      0.4004989520016505,
+      -0.25425198827303575
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.7113671555777066,
+      0.7295174440603124
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.8363650489097622,
+      0.723645993670742
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/calm_song.wav",
+    "va": [
+      0.08894287841216947,
+      -0.17318258784395385
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/melancholy_song.wav",
+    "va": [
+      -0.6189891100373512,
+      -0.34285558123423954
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/calm_song.wav",
+    "va": [
+      0.48822108826616095,
+      -0.1622358074357285
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.9593155226251643,
+      0.5099909436797014
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/sad_song.wav",
+    "va": [
+      -0.7079940701679356,
+      -0.25525182557822884
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.7419716806988517,
+      0.537074775118623
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.7849399527009899,
+      0.44154098739561987
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/calm_song.wav",
+    "va": [
+      0.4110070242547741,
+      -0.16833195718997832
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/excited_song.wav",
+    "va": [
+      0.5946640427791824,
+      0.6999185026613146
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/melancholy_song.wav",
+    "va": [
+      -0.6608549158711827,
+      -0.3787626495303519
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/angry_song.wav",
+    "va": [
+      -0.7704162644723258,
+      0.6372198830848432
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/energetic_song.wav",
+    "va": [
+      0.47967198402936995,
+      0.9731534800034038
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/energetic_song.wav",
+    "va": [
+      0.7400233296516306,
+      0.9676059248646287
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.8501699918336092,
+      0.6268727762979004
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/relaxed_song.wav",
+    "va": [
+      0.4751695640736826,
+      -0.022021811892640963
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.9408075197663528,
+      0.7033925839966279
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/melancholy_song.wav",
+    "va": [
+      -0.7823761192814027,
+      -0.38563403521595413
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/melancholy_song.wav",
+    "va": [
+      -0.5829278495723199,
+      -0.26887948652793514
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.9829942869906154,
+      0.6296001784671816
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/angry_song.wav",
+    "va": [
+      -0.8047760490936955,
+      0.6581289140235766
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/energetic_song.wav",
+    "va": [
+      0.7418652597628098,
+      0.992898319917288
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/energetic_song.wav",
+    "va": [
+      0.6367421175350704,
+      1.0
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.945652472699734,
+      0.39594855069448576
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/angry_song.wav",
+    "va": [
+      -0.8879336163439131,
+      0.6321141328622409
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.9334719166870875,
+      0.5701115979748083
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/excited_song.wav",
+    "va": [
+      0.5274943230215733,
+      0.8000238269472862
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.9042518331438334,
+      0.4712360000554413
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/relaxed_song.wav",
+    "va": [
+      0.5081842257026767,
+      0.1454817265498509
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/melancholy_song.wav",
+    "va": [
+      -0.6249878433540523,
+      -0.5862950022898351
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/sad_song.wav",
+    "va": [
+      -0.5052416895967754,
+      -0.38595835145916063
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/relaxed_song.wav",
+    "va": [
+      0.5251233972439198,
+      -0.04841699850667363
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.9260075715672219,
+      0.7849287700149946
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.7466819614970188,
+      0.7445741447226836
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/melancholy_song.wav",
+    "va": [
+      -0.6248492512599156,
+      -0.32835175474282136
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/energetic_song.wav",
+    "va": [
+      0.5207293426359144,
+      0.9145231052117855
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.7689591749928764,
+      0.3163902886005526
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/melancholy_song.wav",
+    "va": [
+      -0.7471867900044635,
+      -0.49372604939452813
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/angry_song.wav",
+    "va": [
+      -0.9222270867722753,
+      0.7721723669721936
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/excited_song.wav",
+    "va": [
+      0.5490873792416472,
+      0.9058143968938575
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.7186118265193755,
+      0.654739307413189
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/somber_song.wav",
+    "va": [
+      -0.4621157787894963,
+      -0.2904360570558491
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.8832802723288571,
+      0.3718502869930572
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.8737696481566843,
+      0.6400273829539309
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.946475865005102,
+      0.613076041482226
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/melancholy_song.wav",
+    "va": [
+      -0.6856579062712005,
+      -0.42158255594247623
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.8303073574723366,
+      0.4781089634183359
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/relaxed_song.wav",
+    "va": [
+      0.41271354907251445,
+      -0.09172994204870878
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/angry_song.wav",
+    "va": [
+      -0.7179630442880185,
+      0.7761326724566315
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/somber_song.wav",
+    "va": [
+      -0.3285386993583661,
+      0.09336101244813244
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.8757679839311111,
+      0.4068039800404869
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/relaxed_song.wav",
+    "va": [
+      0.5131670300759831,
+      0.03623982631751241
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/somber_song.wav",
+    "va": [
+      -0.34958502484968557,
+      -0.21940212708168488
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.9723158329530045,
+      0.5926455687481119
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/melancholy_song.wav",
+    "va": [
+      -0.35087504675044046,
+      -0.4548294865617003
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/melancholy_song.wav",
+    "va": [
+      -0.37244186801489165,
+      -0.506124100738542
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/angry_song.wav",
+    "va": [
+      -0.8883409408434431,
+      0.7354609318162113
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/relaxed_song.wav",
+    "va": [
+      0.48820410531964864,
+      -0.178048116591207
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/somber_song.wav",
+    "va": [
+      -0.4302954588535232,
+      -0.08524271992416887
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/happy_song.wav",
+    "va": [
+      0.8754237174143296,
+      0.49339115201461803
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/somber_song.wav",
+    "va": [
+      -0.5075292041872727,
+      0.03648794728603319
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/angry_song.wav",
+    "va": [
+      -0.6440209995770255,
+      0.5820892487406981
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/energetic_song.wav",
+    "va": [
+      0.6372496478890407,
+      0.9840095673370236
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/sad_song.wav",
+    "va": [
+      -0.7340361655008992,
+      -0.3178314593046393
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/calm_song.wav",
+    "va": [
+      0.5640425754163851,
+      -0.22944166670532945
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/upbeat_song.wav",
+    "va": [
+      0.8715448051611876,
+      0.5379657296503966
+    ]
+  },
+  {
+    "audio_path": "data/mock/audio/relaxed_song.wav",
+    "va": [
+      0.5124586263647195,
+      -0.13729003896016695
+    ]
+  }
+]

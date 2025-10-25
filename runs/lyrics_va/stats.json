@@ -1,0 +1,22 @@
+{
+  "total_samples": 2000,
+  "train_samples": 1600,
+  "val_samples": 200,
+  "test_samples": 200,
+  "valence_range": [
+    -0.8,
+    0.8
+  ],
+  "arousal_range": [
+    -0.8,
+    0.8
+  ],
+  "avg_token_length": 19.25,
+  "max_token_length": 21,
+  "mood_distribution": {
+    "sad": 500,
+    "happy": 500,
+    "relaxed": 500,
+    "angry": 500
+  }
+}

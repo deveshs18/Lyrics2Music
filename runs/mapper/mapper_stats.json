@@ -1,0 +1,72 @@
+{
+  "total_samples": 1078,
+  "tempo_range": [
+    120.0,
+    120.0
+  ],
+  "density_range": [
+    0.8818181818181818,
+    15.272727272727273
+  ],
+  "velocity_range": [
+    27.77027027027027,
+    100.76489028213166
+  ],
+  "valence_range": [
+    -0.8,
+    0.8
+  ],
+  "arousal_range": [
+    -0.8,
+    0.8
+  ],
+  "quadrant_distribution": {
+    "4": 310,
+    "2": 265,
+    "3": 253,
+    "1": 250
+  },
+  "key_mode_distribution": {
+    "D_minor": 83,
+    "C_major": 76,
+    "A_major": 64,
+    "F_major": 62,
+    "C_minor": 60,
+    "D_major": 60,
+    "F_minor": 56,
+    "A_minor": 56,
+    "G_major": 50,
+    "E_major": 49,
+    "G_minor": 49,
+    "E-_major": 47,
+    "A-_major": 45,
+    "E_minor": 42,
+    "C#_major": 40,
+    "F#_major": 37,
+    "B-_minor": 37,
+    "B_major": 28,
+    "B-_major": 28,
+    "C#_minor": 26,
+    "F#_minor": 24,
+    "E-_minor": 22,
+    "B_minor": 20,
+    "G#_minor": 17
+  },
+  "tempo_bin_distribution": {
+    "4": 1078
+  },
+  "density_bin_distribution": {
+    "3": 716,
+    "2": 213,
+    "4": 121,
+    "1": 27,
+    "0": 1
+  },
+  "velocity_bin_distribution": {
+    "2": 418,
+    "3": 383,
+    "4": 229,
+    "1": 45,
+    "5": 3
+  }
+}

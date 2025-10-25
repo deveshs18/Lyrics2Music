@@ -1,0 +1,68 @@
+# Configuration for training DistilBERT on real MoodyLyrics data
+
+# Data paths
+data:
+  train_file: "runs/lyrics_va/train.jsonl"
+  val_file: "runs/lyrics_va/val.jsonl"
+  test_file: "runs/lyrics_va/test.jsonl"
+  cache_dir: "cache/bert_va_real"
+
+# Model configuration
+model:
+  name: "distilbert-base-uncased"
+  num_labels: 2
+  dropout: 0.1
+
+# Training configuration
+training:
+  num_epochs: 5
+  batch_size: 8  # Reduced for RTX 4060
+  learning_rate: 3e-5
+  weight_decay: 0.01
+  warmup_steps: 100
+  max_grad_norm: 1.0
+  gradient_accumulation_steps: 2
+  fp16: true  # Mixed precision for RTX 4060
+
+# Optimizer
+optimizer:
+  type: "AdamW"
+  betas: [0.9, 0.999]
+  eps: 1e-8
+
+# Scheduler
+scheduler:
+  type: "linear"
+  warmup_ratio: 0.1
+
+# Data processing
+data_processing:
+  max_length: 512
+  train_split: 0.8
+  val_split: 0.1
+  test_split: 0.1
+
+# Validation
+validation:
+  eval_steps: 100
+  save_steps: 500
+  early_stopping_patience: 3
+  early_stopping_threshold: 0.01
+
+# Output
+output:
+  model_dir: "runs/models/lyrics_va_real"
+  log_dir: "runs/logs/lyrics_va_real"
+  save_best_model: true
+  save_last_model: true
+
+# Logging
+logging:
+  log_level: "INFO"
+  log_steps: 50
+  wandb_project: "lyric2music-real"
+  wandb_entity: null
+
+# Reproducibility
+seed: 42
+
