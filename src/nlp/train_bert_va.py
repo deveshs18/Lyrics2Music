@@ -9,10 +9,11 @@ from torch.utils.data import DataLoader
 from transformers import (
     AutoTokenizer, 
     AutoModel, 
-    get_linear_schedule_with_warmup,
-    AdamW
+    get_linear_schedule_with_warmup
 )
 from transformers import DistilBertForSequenceClassification
+# AdamW is now in torch.optim, not transformers
+from torch.optim import AdamW
 import numpy as np
 from pathlib import Path
 import yaml
@@ -23,10 +24,11 @@ from typing import Dict, Any, List, Tuple
 import argparse
 import os
 
+
 from src.common.seed import set_global_seed
 from src.common.utils import setup_logging, load_config, ensure_dir, save_json
-from src.common.metrics import compute_va_rmse, compute_quadrant_f1
 from src.nlp.bert_va_datamodule import BertVADataModule, create_mock_data
+
 
 
 class BertVAModel(nn.Module):
